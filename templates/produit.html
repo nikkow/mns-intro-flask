@@ -1,0 +1,21 @@
+{% extends "base.html" %} 
+{% block content %}
+<img
+  src="https://via.placeholder.com/400x300"
+  alt="Produit"
+  class="product-image" />
+<h1 class="product-title">{{ product.name | upper }}</h1>
+<p class="product-price">{{ "%.2f €" | format(product.price) }}</p>
+<p class="product-description">{{ product.description }}</p>
+<p>Boutique : {{ store }}</p>
+<div class="product-specs">
+  <h3>Caractéristiques :</h3>
+  <ul>
+    <li>✓ Matériau : Premium</li>
+    <li>✓ Dimensions : 30 x 20 x 10 cm</li>
+    <li>✓ Poids : 500g</li>
+    <li>✓ Garantie : 2 ans</li>
+  </ul>
+</div>
+<button class="btn-buy">Ajouter au panier</button>
+{% endblock %}
